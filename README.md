@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hey there! 👋 I'm Ahoora
 
-<!--
-**Itsahoora/Itsahoora** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> Student • Developer • Linux Enthusiast
 
-Here are some ideas to get you started:
+I'm a student who loves building software, learning new technologies, and customizing everything I can get my hands on.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 💻 Front-end & Python developer
+- 🐧 Daily driving Arch Linux + Hyprland
+- 🌱 Currently learning more about C++ language, software engineering and open source software's
+- 🎨 I enjoy creating clean, modern user interfaces
+- ⚡ I like solving problems and building projects from scratch
+- 🎮 Gamer in my free time
+
+## 🛠 Tech Stack
+
+### Languages
+- Python
+- JavaScript
+- HTML
+- CSS
+- C++ (still learning)
+
+### Frameworks & Tools
+- React
+- Git & GitHub
+- Linux
+- VS Code
+
+## 🖥️ My Setup
+
+- 🐧 Arch Linux
+- 🪟 Hyprland
+- 💻 ASUS Vivobook 15
+- ⚙️ foot Terminal
+- 🎨 Cealestia dots
+
+## 📌 Interests
+
+- Programming
+- Open Source software's
+- Web Development
+- UI/UX Design
+- Linux Customization
+- Automation
+
+## 📈 GitHub
+
+I enjoy building projects, experimenting with new ideas, and continuously improving my skills. Every repository is another step in my learning journey.
+
+---
+
+> "Keep learning. Keep building."
