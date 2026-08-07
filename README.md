@@ -2,53 +2,75 @@
 
 > Student • Developer • Linux Enthusiast
 
-I'm a student who loves building software, learning new technologies, and customizing everything I can get my hands on.
+I'm a student passionate about software development, open source, and Linux. I enjoy building useful applications, learning new technologies, and creating clean, modern user experiences.
+
+---
 
 ## 🚀 About Me
 
 - 💻 Front-end & Python developer
 - 🐧 Daily driving Arch Linux + Hyprland
-- 🌱 Currently learning more about C++ language, software engineering and open source software's
-- 🎨 I enjoy creating clean, modern user interfaces
-- ⚡ I like solving problems and building projects from scratch
+- 🌱 Currently learning C++ and software engineering
+- 🎨 Passionate about UI/UX and desktop customization
+- ⚡ Love solving problems and building projects from scratch
+- 🚀 Always exploring new technologies and improving my skills
 - 🎮 Gamer in my free time
 
-## 🛠 Tech Stack
+---
+
+## 🌱 Currently
+
+- 📚 Learning modern C++ and object-oriented programming
+- 🔨 Building personal and open-source projects
+- 🌐 Expanding my web development skills
+- 🐧 Customizing my Linux desktop and workflow
+- 🤝 Looking for opportunities to contribute to open-source projects
+
+---
+
+## 🛠️ Tech Stack
 
 ### Languages
+
 - Python
 - JavaScript
 - HTML
 - CSS
-- C++ (still learning)
+- C++ *(learning)*
 
 ### Frameworks & Tools
-- React
+
 - Git & GitHub
 - Linux
 - VS Code
 
+---
+
 ## 🖥️ My Setup
 
-- 🐧 Arch Linux
-- 🪟 Hyprland
-- 💻 ASUS Vivobook 15
-- ⚙️ foot Terminal
-- 🎨 Cealestia dots
-
-## 📌 Interests
-
-- Programming
-- Open Source software's
-- Web Development
-- UI/UX Design
-- Linux Customization
-- Automation
-
-## 📈 GitHub
-
-I enjoy building projects, experimenting with new ideas, and continuously improving my skills. Every repository is another step in my learning journey.
+- 🐧 **OS:** Arch Linux
+- 🪟 **WM:** Hyprland
+- ⚙️ **Terminal:** foot
+- 🎨 **Desktop:** Caelestia
+- 💻 **Laptop:** ASUS Vivobook 15
 
 ---
 
-> "Keep learning. Keep building."
+## 🎯 Interests
+
+- 💻 Programming
+- 🐧 Linux & Open Source
+- 🌐 Web Development
+- 🎨 UI/UX Design
+- ⚡ Automation
+- 🛠️ Software Engineering
+
+---
+
+## 📈 GitHub
+
+I believe the best way to learn is by building. Every repository represents something new I've explored, improved, or created. I'm always looking for opportunities to learn, collaborate, and grow as a developer.
+
+---
+
+> *"Keep learning. Keep building."* 🚀
