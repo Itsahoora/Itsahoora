@@ -50,8 +50,8 @@ I'm a student passionate about software development, open source, and Linux. I e
 
 - 🐧 **OS:** Arch Linux
 - 🪟 **WM:** Hyprland
-- ⚙️ **Terminal:** foot
-- 🎨 **Desktop:** Caelestia
+- ⚙️ **Terminal:** kitty
+- 🎨 **Desktop:** Custom Shell 
 - 💻 **Laptop:** ASUS Vivobook 15
 
 ---
